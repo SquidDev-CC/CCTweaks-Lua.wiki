@@ -15,6 +15,8 @@ Like Lua's `string` library, all methods exposed in the `biginteger` library can
 print(a:bor(1))
 ```
 
+## Methods
+
 ### Operators
 All arithmetic and bit operands are implemented and can be accessed through the library or using the relevant operator. Any number of arguments to these methods can be a `biginteger`: all other arguments will be coerced to a number.
 
@@ -59,14 +61,24 @@ Return the [modular multiplicative inverse](https://en.wikipedia.org/wiki/Modula
 #### `biginteger.gcd(a:biginteger, b:biginteger)`
 Return the [greatest common divisor](https://en.wikipedia.org/wiki/Greatest_common_divisor) of `a` and `b. Returns 0 if both `a` and `b` are 0.
 
-### `biginteger.modpow(value:biginteger, exponent:biginteger, mod:biginteger)`
+#### `biginteger.modpow(value:biginteger, exponent:biginteger, mod:biginteger)`
 Returns a number whose value is `(value ^ exponent) % mod`. Returns `NaN` if `mod` is less than or equal to 0.
 
-### `biginteger.abs(value:biginteger)`
+#### `biginteger.abs(value:biginteger)`
 Returns the absolute value of this number.
 
-### `biginteger.min(a:biginteger, b:biginteger)`
+#### `biginteger.min(a:biginteger, b:biginteger)`
 Returns the minimum value of these two values
 
-### `biginteger.max(a:biginteger, b:biginteger)`
+#### `biginteger.max(a:biginteger, b:biginteger)`
 Returns the maximum value of these two values
+
+### Prime number methods
+#### `biginteger.isProbPrime(value:biginteger[, certainty:int])`
+Returns true if this number is probably prime. If this method returns true then the probability that this value is prime is greater than `1 - 0.5^certainty`.
+
+#### `biginteger.nextProbPrime(value:biginteger)`
+Returns the next number that is probably prime. This uses a certainty of 100.
+
+#### `biginteger.newProbPrime(len:int[, seed:int])`
+Returns a positive `biginteger` that is probably prime with the specified length. This uses a certainty of 100. If running under the Cobalt VM then the current RNG will be used, otherwise a seed must be manually specified.
