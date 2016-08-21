@@ -1,0 +1,1 @@
+CCTweaks-Lua is a set of modifications to ComputerCraft's core. These modifications are designed to be suitable for Minecraft and emulators alike. For a feature list see the [Read Me](https://github.com/SquidDev-CC/CCTweaks-Lua/blob/master/README.md).
