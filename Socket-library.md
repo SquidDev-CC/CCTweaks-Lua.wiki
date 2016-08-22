@@ -7,19 +7,21 @@ local connection = socket.connect("127.0.0.1", 1000)
 
 -- Wait for a connection
 while not connection.checkConnected() do
-  sleep(0.05)
+    sleep(0.05)
 end
 
-local run = true
-while run do
-  local msg = connection.read()
-  if msg and #msg > 0 do
-    print(msg)
-    run = msg ~= "quit"
-  end
-  sleep(0.05)
+while true do
+    -- Read the message from 127.0.0.1
+    local msg = connection.read()
+    if msg and #msg > 0 then
+        print(msg)
+        -- Stop upon receiving "quit"
+        if msg == "quit" then break end
+    end
+    sleep(0.05)
 end
 
+-- Close the handle. If you don't do this then other people won't be able to open sockets!
 connection.close()
 ```
 
