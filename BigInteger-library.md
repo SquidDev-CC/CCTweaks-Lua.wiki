@@ -78,7 +78,7 @@ Returns the maximum value of these values
 
 ### Prime number methods
 #### `biginteger.isProbPrime(value:biginteger[, certainty:int])`
-Returns true if this number is probably prime. If this method returns true then the probability that this value is prime is greater than `1 - 0.5^certainty`.
+Returns true if this number is probably prime. If this method returns true then the probability that this value is prime is greater than `1 - 0.5^certainty`. This defaults to a certainty of 100.
 
 #### `biginteger.nextProbPrime(value:biginteger)`
 Returns the next number that is probably prime. This uses a certainty of 100.
