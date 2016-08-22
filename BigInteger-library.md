@@ -1,7 +1,7 @@
 The `biginteger` library exposes Java's [`BigInteger`](https://docs.oracle.com/javase/8/docs/api/java/math/BigInteger.html) class to Lua to enable fast implementations of cryptographic algorithms.
 
 ## Examples
-The `biginteger` library has support for all basic bit and airthmetic operations.
+The `biginteger` library has support for all basic bit and arithmetic operations.
 
 ```lua
 local a = biginteger.new(23)
