@@ -16,7 +16,7 @@ print(a:bor(1))
 ```
 
 ## Configuration
-The `biginteger` library can be enabled or disabled using the `API.bigInteger` config option.
+The `biginteger` library can be enabled or disabled using the `APIs.bigInteger` config option.
 
 ## Methods
 
