@@ -1,7 +1,7 @@
 The `biginteger` library exposes Java's [`BigInteger`](https://docs.oracle.com/javase/8/docs/api/java/math/BigInteger.html) class to Lua to enable fast implementations of cryptographic algorithms.
 
 ## Examples
-The `biginteger` library has support for all basic bit and airthmetic operations 
+The `biginteger` library has support for all basic bit and airthmetic operations.
 
 ```lua
 local a = biginteger.new(23)
@@ -71,10 +71,10 @@ Returns a number whose value is `(value ^ exponent) % mod`. Returns `NaN` if `mo
 Returns the absolute value of this number.
 
 #### `biginteger.min(a:biginteger, ...:biginteger)`
-Returns the minimum value of these values
+Returns the minimum value of these values.
 
 #### `biginteger.max(a:biginteger, ...:biginteger)`
-Returns the maximum value of these values
+Returns the maximum value of these values.
 
 ### Prime number methods
 #### `biginteger.isProbPrime(value:biginteger[, certainty:int])`
