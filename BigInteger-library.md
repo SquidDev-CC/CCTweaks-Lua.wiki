@@ -15,6 +15,9 @@ Like Lua's `string` library, all methods exposed in the `biginteger` library can
 print(a:bor(1))
 ```
 
+## Configuration
+The `biginteger` library can be enabled or disabled using the `API.bigInteger` config option.
+
 ## Methods
 
 ### Operators
@@ -44,7 +47,7 @@ Less than equals | `le`    | `<=`   | Comparison
 
 ### Conversion methods
 #### `biginteger.new(value:number)`
-Create a new biginteger from a number. If the argument is a string then it will be converted to a string.
+Create a new biginteger from a number. If the argument is a string then it will be converted to a number.
 
 #### `bitinteger.tostring(value:biginteger)`
 Convert a biginteger to a string. This can also be done with the `tostring` function.
@@ -52,7 +55,7 @@ Convert a biginteger to a string. This can also be done with the `tostring` func
 #### `bitinteger.tonumber(value:biginteger)`
 Convert a biginteger to a number. This can also be done with the `tonumber` function.
 
-**Warning:** There may be a loss of precision when converting to a number using this method: this converts to 64 bit integer before converting to a Lua number.
+**Warning:** There may be a loss of precision when converting to a number using this method: this converts to 64 bit double before converting to a Lua number.
 
 ### Arithmetic methods
 #### `biginteger.modinv(value:biginteger, mod:biginteger)`
@@ -67,11 +70,11 @@ Returns a number whose value is `(value ^ exponent) % mod`. Returns `NaN` if `mo
 #### `biginteger.abs(value:biginteger)`
 Returns the absolute value of this number.
 
-#### `biginteger.min(a:biginteger, b:biginteger)`
-Returns the minimum value of these two values
+#### `biginteger.min(a:biginteger, ...:biginteger)`
+Returns the minimum value of these values
 
-#### `biginteger.max(a:biginteger, b:biginteger)`
-Returns the maximum value of these two values
+#### `biginteger.max(a:biginteger, ...:biginteger)`
+Returns the maximum value of these values
 
 ### Prime number methods
 #### `biginteger.isProbPrime(value:biginteger[, certainty:int])`
