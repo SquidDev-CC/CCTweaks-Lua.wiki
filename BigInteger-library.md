@@ -62,7 +62,7 @@ Convert a biginteger to a number. This can also be done with the `tonumber` func
 Return the [modular multiplicative inverse](https://en.wikipedia.org/wiki/Modular_multiplicative_inverse). If no such value exists (value is not relatively prime to mod) then `NaN` is returned.
 
 #### `biginteger.gcd(a:biginteger, b:biginteger)`
-Return the [greatest common divisor](https://en.wikipedia.org/wiki/Greatest_common_divisor) of `a` and `b. Returns 0 if both `a` and `b` are 0.
+Return the [greatest common divisor](https://en.wikipedia.org/wiki/Greatest_common_divisor) of `a` and `b`. Returns 0 if both `a` and `b` are 0.
 
 #### `biginteger.modpow(value:biginteger, exponent:biginteger, mod:biginteger)`
 Returns a number whose value is `(value ^ exponent) % mod`. Returns `NaN` if `mod` is less than or equal to 0.
