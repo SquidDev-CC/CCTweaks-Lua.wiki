@@ -1,4 +1,4 @@
-The `bitop` library provides an extended set of functions to operator on the bits of integers. Its is also twice as fast as vanilla's library as it does not have to go through CC's conversion mechanism.
+The `bitop` library provides an extended set of functions to operator on the bits of integers. It is also twice as fast as vanilla's library as it does not have to go through CC's conversion mechanism.
 
 ## Examples
 ```lua
