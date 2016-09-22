@@ -1,5 +1,7 @@
 Vanilla ComputerCraft uses a Lua implementation written in Java known as LuaJ. This page describes alternative Lua implementations and extensions to the current one which can be used.
 
+**Warning:** These runtimes are pretty stable but if you encounter an issue with CCTweaks or ComputerCraft, please test with the default Lua implementation before reporting.
+
 # Cobalt
 [Cobalt](https://github.com/SquidDev/Cobalt) is a fork of LuaJ with several features added and many fixed bugs.
 
