@@ -12,7 +12,7 @@ print(bitop.tohex(masked, 2))
 The `bitop` library can be enabled or disabled using the `APIs.bitop` config option.
 
 ## Documentation
-The API is modelled off of [LuaJIT's `bit` library(http://bitop.luajit.org/api.html) and so there are differences to the [vanilla `bit` library](http://www.computercraft.info/wiki/Bit_(API)).
+The API is modelled off of [LuaJIT's `bit` library](http://bitop.luajit.org/api.html) and so there are differences to the [vanilla `bit` library](http://www.computercraft.info/wiki/Bit_(API)).
  - More than two values can be passed for `band`, `bor`, and `bxor`.
  - `lshift`, `rshift` and `arshift` instead of `blshift`, `blogic_rshift` and `brshift` (like the `bit32` API).
  - Added `tobit`, `tohex`, `rol`, `ror` and `bswap`
