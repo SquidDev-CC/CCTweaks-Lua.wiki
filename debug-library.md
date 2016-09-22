@@ -6,4 +6,4 @@ The `debug` library aids debugging of code, allowing tracing method calls and ge
 The debug library can be enabled through the `APIs.debug` option.
 
 ## Documentation
-The documentation for the `debug` library can be found on the [Lua website](http://www.lua.org/manual/5.1/manual.html#5.9)
+The documentation for the `debug` library can be found on the [Lua website](http://www.lua.org/manual/5.1/manual.html#5.9).
