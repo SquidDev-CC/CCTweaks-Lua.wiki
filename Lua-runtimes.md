@@ -25,11 +25,10 @@ ComputerCraft terminates code if it has been running for too long without yieldi
 Cobalt adds an option (`Computer.timeoutError`) to terminate directly after the time has elapsed. This timeout will also occur within some library code (such as long pattern matches).
 
 # LuaJC
-LuaJC is an extension to LuaJ and Cobalt which compiles Lua code to Java bytecode. This provides performance gains of up to 2x faster.
+[LuaJC](https://github.com/SquidDev/luaj.luajc) is an extension to LuaJ and Cobalt which compiles Lua code to Java bytecode. This provides performance gains of up to 2x faster.
 
 ## Configuration
 LuaJC can be enabled with the `Computer.luaJC` flag. Bytecode verification can be enabled using `Computer.luaJCVerify`. Do not enable this unless reporting bugs as there is a major performance hit when compiling.
-
 
 ## Reporting bugs and a warning
 Compiling Lua to Java is a complicated task there may be programs which do not run correctly or crash. Whilst I believe all the bugs have been fixed, if you do find a bug please report it to the [LuaJC repo](https://github.com/SquidDev/luaj.luajc).
