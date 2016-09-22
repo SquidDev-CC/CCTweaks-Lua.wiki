@@ -6,7 +6,7 @@ Vanilla ComputerCraft uses a Lua implementation written in Java known as LuaJ. T
 [Cobalt](https://github.com/SquidDev/Cobalt) is a fork of LuaJ with several features added and many fixed bugs.
 
 ## Configuration
-Cobalt can be enabled with `Computer.cobalt`. The custom yield handler can be enabled with `Cobalt.timeoutError`.
+Cobalt can be enabled with `Computer.cobalt`. The custom timeout handler can be enabled with `Cobalt.timeoutError`.
 
 ## Features
 
@@ -19,7 +19,7 @@ Cobalt passes many more of Lua's tests than conventional LuaJ meaning many progr
 ### Improved error messages
 Calling `pront()` under Cobalt will include information about the context like vanilla Lua. In this case you would get `attempt to call global 'pront' (a nil value)`.
 
-### (Optional) Improved yield detection
+### (Optional) Improved timeout errors
 ComputerCraft terminates code if it has been running for too long without yielding. However when you are stuck in an infinite loop which doesn't touch ComputerCraft code (such as `while true do end`) this error is not processed and so the computer shuts down. 
 
 Cobalt adds an option (`Computer.timeoutError`) to terminate directly after the time has elapsed. This timeout will also occur within some library code (such as long pattern matches).
