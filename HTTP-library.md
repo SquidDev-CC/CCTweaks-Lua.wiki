@@ -2,7 +2,7 @@ CCTweaks ships with several extensions to the default [HTTP API](http://www.comp
 
 ### Requests
 
-#### `http.fetch(url:string, data:string|nil, headers:table|nil, verb:string|nil):boolean,string|nil
+#### `http.fetch(url:string, data:string|nil, headers:table|nil, verb:string|nil):boolean,string|nil`
 `http.fetch` is pretty much identical to [`http.request`](http://www.computercraft.info/wiki/Http.request) with two differences:
 
  - You can pass a 4th argument to `http.fetch` to specify the HTTP verb which should be used. Valid values are "GET", "POST", "HEAD", "OPTIONS", "PUT", "DELETE" and "TRACE". If you want to use another verb you can use `X-HTTP-Method-Override` in the header.
