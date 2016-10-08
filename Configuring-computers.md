@@ -12,3 +12,13 @@ It is possible to overload the system with file handles through ComputerCraft. T
 CCTweaks provides an option to specify a custom bios path, making it easier to use a custom bios. The path must start with a leading `/`: if this is not the case or the file cannot be found then the default will be used. 
 
 This is configured through the `Computer.biosPath` option.
+
+# Multi-threading
+CCTweaks allows executing multiple computers at once, so long running tasks don't block other computers. 
+
+**Note:** This only works under the [Cobalt runtime](https://github.com/SquidDev-CC/CCTweaks-Lua/wiki/Lua-runtimes#cobalt)
+
+**Warning:** This feature is still experimental and so may exhibit different behaviour to vanilla ComputerCraft's handling.
+
+ - `Computer.MultiThreading.enabled`: Enable the custom threading system.
+ - `Computer.MultiThreading.threads`: The number of threads on which execute computers. More threads means more computers can execute at once, at the expense of performance. This requires `enabled` to be true.
