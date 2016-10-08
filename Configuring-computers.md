@@ -16,7 +16,7 @@ This is configured through the `Computer.biosPath` option.
 # Multi-threading
 CCTweaks allows executing multiple computers at once, so long running tasks don't block other computers. 
 
-**Note:** This only works under the [Cobalt runtime](https://github.com/SquidDev-CC/CCTweaks-Lua/wiki/Lua-runtimes#cobalt)
+**Note:** This only works under the [Cobalt runtime](https://github.com/SquidDev-CC/CCTweaks-Lua/wiki/Lua-runtimes#cobalt).
 
 **Warning:** This feature is still experimental and so may exhibit different behaviour to vanilla ComputerCraft's handling.
 
