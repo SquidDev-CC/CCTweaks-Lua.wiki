@@ -34,3 +34,6 @@ LuaJC can be enabled with the `Computer.LuaJC.enabled` flag. Bytecode verificati
 Compiling Lua to Java is a complicated task there may be programs which do not run correctly or crash. Whilst I believe all the bugs have been fixed, if you do find a bug please report it to the [LuaJC repo](https://github.com/SquidDev/luaj.luajc).
 
 Before doing so please enable `Computer.luaJCVerify` and rerun the problematic script. Please include the versions of CCTweaks/CCTweaks-Lua being used, whether Cobalt is enabled, the script and your log files.
+
+# Rembulan
+[Rembulan](https://github.com/mjanicek/rembulan) is an implementation of Lua 5.3 for the JVM. Lua 5.3 allows you to use the latest features of Lua such as binary operators, `_ENV` and `goto` (please don't). However, some programs will be incompatible as Lua 5.2 and above have removed the `getfenv` and `setfenv` functions.
