@@ -84,4 +84,7 @@ Returns true if this number is probably prime. If this method returns true then 
 Returns the next number that is probably prime. This uses a certainty of 100.
 
 #### `biginteger.newProbPrime(len:int[, seed:int])`
-Returns a positive `biginteger` that is probably prime with the specified length. This uses a certainty of 100. If running under the Cobalt VM then the current RNG will be used, otherwise a seed must be manually specified.
+Returns a positive `biginteger` that is probably prime with the specified number of bits. This uses a certainty of 100. This will use the global `biginteger` seed if one is not specified.
+
+#### `biginteger.seed(value:biginteger)`
+Set the seed for the random number generator.
