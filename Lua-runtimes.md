@@ -25,3 +25,6 @@ Calling `pront()` under Cobalt will include information about the context like v
 ComputerCraft terminates code if it has been running for too long without yielding. However when you are stuck in an infinite loop which doesn't touch ComputerCraft code (such as `while true do end`) this error is not processed and so the computer shuts down. 
 
 Cobalt adds an option (`Computer.timeoutError`) to terminate directly after the time has elapsed. This timeout will also occur within some library code (such as long pattern matches).
+
+#### Multi-threading
+Cobalt is 100% thread safe, meaning multiple computers can be run at once. To allow this, see the Multi-threading documentation.
