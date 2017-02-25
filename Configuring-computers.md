@@ -9,7 +9,9 @@ This value can be changed through the `Computer.computerThreadTimeout` configura
 It is possible to overload the system with file handles through ComputerCraft. To prevent that CCTweaks provides the `Computer.maxFilesHandles` option to limit the number of open file handles a computer can have. This is set to 1024.
 
 # Custom bios
-CCTweaks provides an option to specify a custom bios path, making it easier to use a custom bios. The path must start with a leading `/`: if this is not the case or the file cannot be found then the default will be used. 
+CCTweaks provides an option to specify the path to the bios file, making it easier to use a custom bios. The specified file is used as the bios for all computers. It is worth noting that the specified file is looked for on the class path: and so must be bundled up into a jar.
+
+When specifying a file, the path must start with a leading `/`: if this is not the case or the file cannot be found then the default will be used. 
 
 This is configured through the `Computer.biosPath` option.
 
