@@ -40,6 +40,9 @@ All configuration options live under `APIs.Socket`:
 #### `socket.connect(address:string[, port:int])`
 Connect to a socket on a particular port. This will error if the address is in an incorrect format or too many sockets are open.
 
+#### `socket.websocket(address:string[, headers:table])`
+Connect to a websocket on the given address. The address can include the port (`example.com:8080`) and the protocol to use (`ws://example.com` or `wss://example.com`).
+
 ### Connection methods
 #### `connection.checkConnected():boolean`
 Checks if the socket is connected. This returns `true` if it is connected, `false` if it isn't or errors if no connection could be made. You should poll this before reading or writing any content from the socket.
